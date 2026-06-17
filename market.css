@@ -1,0 +1,45 @@
+.market-ticker{
+    width:100%;
+    overflow:hidden;
+    background:#041326;
+    border-top:1px solid rgba(255,255,255,.08);
+    border-bottom:1px solid rgba(255,255,255,.08);
+    padding:12px 0;
+}
+
+.ticker-track{
+    display:flex;
+    align-items:center;
+    gap:50px;
+    white-space:nowrap;
+    animation:tickerMove 30s linear infinite;
+    width:max-content;
+}
+
+.ticker-item{
+    display:flex;
+    align-items:center;
+    gap:8px;
+    color:#fff;
+    font-family:'Inter',sans-serif;
+    font-size:14px;
+}
+
+.symbol{
+    color:#7f97b8;
+    font-weight:500;
+}
+
+.price{
+    color:#fff;
+    font-weight:700;
+}
+
+@keyframes tickerMove{
+    from{
+        transform:translateX(100%);
+    }
+    to{
+        transform:translateX(-100%);
+    }
+}
